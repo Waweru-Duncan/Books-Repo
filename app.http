@@ -1,0 +1,100 @@
+// Basic routes
+ GET http://localhost:3000/
+
+ 
+
+// Get all books
+###
+ GET http://localhost:3000/api/books
+
+// Get specific book
+###
+ GET http://localhost:3000/api/books/5
+
+
+//update a book
+###
+PUT http://localhost:3000/api/books/6
+Content-Type: application/json
+
+{
+  "title": "blossoms",
+  "author": "gids"
+}
+//add a new book
+###
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "title": "The Hono Handbook",
+  "author": "Gideon Tororei"
+}
+//delete a book
+### 
+DELETE http://localhost:3000/api/books/7
+
+
+
+
+
+
+
+
+
+
+
+### 
+GET http://localhost:3000/
+
+### Get All Users
+GET http://localhost:3000/api/users
+
+### Get User by ID
+GET http://localhost:3000/api/users/1
+
+### Create New User
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "username": "John Doe",
+  "email": "john.doe@example.com",
+  "password": "password123"
+}
+
+
+
+### Update User
+PUT http://localhost:3000/api/users/1
+Content-Type: application/json
+
+{
+  "username": "John gid",
+  "email": "john.j@example.com",
+  "password": "newpassword123"
+}
+
+### Delete User
+DELETE http://localhost:3000/api/users/2
+
+
+### Register User
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "ane_doe",
+  "email": "ane.doe@example.com",
+  "password": "securepassword123"
+}
+
+### Login User
+POST http://localhost:3000/api/auth/login
+Authorization: Bearer "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwidXNlcm5hbWUiOiJhbmVfZG9lIiwiZW1haWwiOiJhbmUuZG9lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzYxNjUzNDk1LCJleHAiOjE3NjE2NTcwOTV9.sZM6PZdA9Bq70btoP8x5I81p-rlEEmuPGM6OOLhLuGk"
+Content-Type: application/json
+
+{
+  "email": "ane.doe@example.com",
+  "password": "securepassword123"
+}
