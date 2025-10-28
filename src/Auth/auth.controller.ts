@@ -43,13 +43,14 @@ export const createUser = async (c: Context) => {
         const saltRounds = bcrypt.genSaltSync(10);
         const hashedPassword = bcrypt.hashSync(body.password, saltRounds);
         body.password = hashedPassword;
+        console.log(hashedPassword)
 
         //insert user with hashed password to DB
         const result = await authServices.createUserService(body.username, body.email, body.password);
-        if (result === "User Registered successfully 🎊") {
-            return c.json({ message: result }, 201);
+        if (result === "Failed to register user") {
+            return c.json({ error: result }, 500);
         }
-        return c.json({ error: result }, 500);
+        return c.json({ message: result }, 201);
     } catch (error: any) {
         console.error('Error creating user:', error);
         return c.json({ error: error.message }, 500);
@@ -100,6 +101,8 @@ export const loginUser = async (c: Context) => {
         };
 
         //return token and user info
+
+        console.log('🔐 Using secret key for token generation', secretKey );
         return c.json({ message: 'Login successful 🎉', token: token, userInfo: userInfo }, 200);
 
     } catch (error: any) {

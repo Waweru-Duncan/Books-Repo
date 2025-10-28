@@ -58,9 +58,9 @@ POST http://localhost:3000/api/users
 Content-Type: application/json
 
 {
-  "username": "John Doe",
-  "email": "john.doe@example.com",
-  "password": "password123"
+  "username": "Peter",
+  "email": "Peter@example.com",
+  "password": "@124admin"
 }
 
 
@@ -84,17 +84,16 @@ POST http://localhost:3000/api/auth/register
 Content-Type: application/json
 
 {
-  "username": "ane_doe",
-  "email": "ane.doe@example.com",
+  "username": "ann",
+  "email": "ann@example.com",
   "password": "securepassword123"
 }
 
 ### Login User
 POST http://localhost:3000/api/auth/login
-Authorization: Bearer "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NiwidXNlcm5hbWUiOiJhbmVfZG9lIiwiZW1haWwiOiJhbmUuZG9lQGV4YW1wbGUuY29tIiwiaWF0IjoxNzYxNjUzNDk1LCJleHAiOjE3NjE2NTcwOTV9.sZM6PZdA9Bq70btoP8x5I81p-rlEEmuPGM6OOLhLuGk"
 Content-Type: application/json
 
 {
-  "email": "ane.doe@example.com",
+  "email": "ann@example.com",
   "password": "securepassword123"
 }
