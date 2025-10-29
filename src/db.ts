@@ -5,10 +5,10 @@ dotenv.config();
 
 // SQL Server configuration using environment variables
 const config = {
-  server: process.env.DB_SERVER || 'KIMANI-TECH',
-  database: process.env.DB_NAME || 'libraryDB',
-  user: process.env.DB_USERNAME || 'sa',
-  password: process.env.DB_PASSWORD || 'Kim@39063533#',
+  server: process.env.DB_SERVER,
+  database: process.env.DB_NAME,
+  user: process.env.DB_USERNAME,
+  password: process.env.DB_PASSWORD,
   options: {
     enableArithAbort: process.env.DB_ENABLE_ARITH_ABORT === 'true',
     trustServerCertificate: process.env.DB_TRUST_SERVER_CERTIFICATE === 'true',
